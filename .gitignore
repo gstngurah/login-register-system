@@ -1,0 +1,6 @@
+# Session, OS, IDE
+*.log
+/.idea
+/.vscode
+/vendor
+.env
